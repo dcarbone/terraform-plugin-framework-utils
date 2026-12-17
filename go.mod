@@ -3,7 +3,7 @@ module github.com/dcarbone/terraform-plugin-framework-utils/v3
 go 1.25.0
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/hashicorp/terraform-plugin-framework v1.19.0
 	github.com/hashicorp/terraform-plugin-go v0.31.0
 	github.com/stretchr/testify v1.12.1
